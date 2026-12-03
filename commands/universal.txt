@@ -1,0 +1,8 @@
+1.ls->It returns list of items in the current directory.
+2.cd->It is used to change your current directory.
+3.mkdir->Creates a new folder in current directory.
+4.touch->Create a new file in current directory.
+5.nano->It is a file editor,text based files only.
+6.rm->It is use to delete file.
+7.rm -r->It is use to delete folder.
+8.mv->It is used to rename file or folder.

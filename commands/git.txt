@@ -1,0 +1,3 @@
+Git init->Create a new and empty git repository in current directory.
+Git clone->It is a command used to copy an existing git repository from a 
+remote location (such as github) to your local computer.
