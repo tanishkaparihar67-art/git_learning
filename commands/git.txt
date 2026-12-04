@@ -13,3 +13,11 @@ commit.
 Git commit->It is a command used to save staged changes in the local
 git repository with a meaningful message for tracking project
 history.
+
+git restrore->This command used to discard changes made to files or restore
+files to their previous state.
+
+git checkout->It is used to switch branches or restore files in git.
+
+git push->It is used to upload your local project changes to github
+or another remote repository.
