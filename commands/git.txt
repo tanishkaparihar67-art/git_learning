@@ -1,3 +1,15 @@
 Git init->Create a new and empty git repository in current directory.
+
 Git clone->It is a command used to copy an existing git repository from a 
 remote location (such as github) to your local computer.
+
+Git status->It is a command used to check the current state of files in a
+git repository and identify modified, stagged, and untracked files.
+
+Git add->It is a command used to move new or modified files into the
+staging area so they can be saved in the git repository through a
+commit.
+
+Git commit->It is a command used to save staged changes in the local
+git repository with a meaningful message for tracking project
+history.
