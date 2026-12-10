@@ -1,0 +1,2 @@
+It is the process of analysing and understanding a dataset using 
+statiscal techniques and visualisation to discover patterns, trends, relationship, and outliers.

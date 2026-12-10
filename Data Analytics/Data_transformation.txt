@@ -1,0 +1,2 @@
+Data transformation is the process of converting data from one format, structure, or values
+ into another format to make it suitable for analysis.

@@ -1,0 +1,10 @@
+Data cleaning is the process of identifying and correcting or removing incorrect, duplicate, incomplete, and inconsistent
+data to improve data quality and accuracy.
+
+Common steps of data cleaning:-
+1. Remove Duplicates: Remove repeated records.
+2. Handle Missing Values: Fill or remove empty values.
+3. Correct Errors: Fix spelling and typing mistakes.
+4. Remove Unwanted Data: Delete unnecessary columns or rows.
+5.Format Data: Maintain a consistent format.
+6. Handle Outliers: Identify unusual values.
